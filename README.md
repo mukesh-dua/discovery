@@ -4,35 +4,26 @@
   <tr>
     <td align="center" width="320">
       <img src="includes/media/windows.svg" width="96" height="96" alt="Windows logo"><br>
-      <a href="https://aka.ms/discovery/download/preview/x64/current"><img src="includes/media/windows-download-card.svg" width="220" height="80" alt="Download Windows 11"></a><br>
+      <a href="https://aka.ms/discovery/download/stable/x64/current"><img src="includes/media/windows-download-card.svg" width="220" height="80" alt="Download Windows 11"></a><br>
       <strong>User Installer</strong>
-      <a href="https://aka.ms/discovery/download/preview/x64/current"><strong>x64</strong></a>
-      <a href="https://aka.ms/discovery/download/preview/arm64/current"><strong>Arm64</strong></a>
-      <a href="https://aka.ms/discovery/download/preview/osx/current"><strong>macOS</strong></a>
-      <a href="https://aka.ms/discovery/download/preview/rhel/current"><strong>RHEL</strong></a>
+      <a href="https://aka.ms/discovery/download/stable/x64/current"><strong>x64</strong></a>
+      <a href="https://aka.ms/discovery/download/stable/arm64/current"><strong>Arm64</strong></a>
+      <a href="https://aka.ms/discovery/download/stable/osx/current"><strong>macOS</strong></a>
+      <a href="https://aka.ms/discovery/download/stable/rhel/current"><strong>RHEL</strong></a>
     </td>
     <td valign="middle">
-      A self-contained desktop app - no SDK, no cloud setup. Current release: <strong>v0.15.21</strong>.<br>
+      A self-contained desktop app - no SDK, no cloud setup. Current release: <strong>v1.0.1</strong>.<br>
       <sub>Windows x64, Windows ARM64, macOS, and RHEL x64 (RPM) installers are available today.</sub><br><br>
       🛠️ <a href="docs/discovery-app/install.md">Install guide</a> - setup, verification, and upgrade steps.
     </td>
   </tr>
 </table>
 
-**Previous release** — this repo keeps only the current and the immediately preceding version available for download.
-
-| Version | Date | Platform | Installer |
-| --- | --- | --- | --- |
-| v0.15.20 _(previous)_ | 2026-10-20 | Windows x64 | [`Discovery-app-0.15.20-preview-win-x64.exe`](https://aka.ms/discovery/download/preview/x64/previous) |
-| v0.15.20 _(previous)_ | 2026-10-20 | Windows Arm64 | [`Discovery-app-0.15.20-preview-win-arm64.exe`](https://aka.ms/discovery/download/preview/arm64/previous) |
-| v0.15.20 _(previous)_ | 2026-10-20 | macOS | [`Discovery-app-0.15.20-preview-osx-arm64.dmg`](https://aka.ms/discovery/download/preview/osx/previous) |
-| v0.15.20 _(previous)_ | 2026-10-20 | RHEL x64 | [`discovery-app-preview-0.15.20-1.el9.x86_64.rpm`](https://aka.ms/discovery/download/preview/rhel/previous) |
-
 ---
 
-# Microsoft Discovery community
+# Microsoft Discovery
 
-Welcome to the **Microsoft Discovery community** — the public home for the Discovery platform, where users, partners, and the product team build together. We're proud to announce that the [Microsoft Discovery Discussions forum](https://techcommunity.microsoft.com/category/azure/discussions/microsoft-discovery-discussions) is now open on the Microsoft Community Hub! Share what you've built, ask questions, file bugs, suggest ideas, and see what other Discovery users are doing across disciplines.
+Welcome to the **Microsoft Discovery repository** — the public home for the Discovery platform, where users, partners, and the product team build together. We're proud to announce that the [Microsoft Discovery Discussions forum](https://techcommunity.microsoft.com/category/azure/discussions/microsoft-discovery-discussions) is now open on the Microsoft Community Hub! Share what you've built, ask questions, file bugs, suggest ideas, and see what other Discovery users are doing across disciplines.
 
 > **Microsoft Discovery is an extensible platform that brings together agentic orchestration, advanced reasoning, a graph-based knowledge foundation, and high-performance computing for accelerating scientific research and R&D workflows.**
 
@@ -40,10 +31,40 @@ Microsoft Discovery is offered in two complementary experiences: an enterprise-g
 
 | Experience | What it is | Where to start |
 | --- | --- | --- |
-| 🖥️ **Microsoft Discovery app** | A local, desktop client for individual evaluation. **Distributed from this repository.** | [`docs/discovery-app/`](docs/discovery-app/) — install, quickstart, feedback |
+| 🖥️ **Microsoft Discovery app** | A local, desktop client for individual evaluation. **Distributed from this repository.** | [Microsoft Learn](https://learn.microsoft.com/azure/microsoft-discovery/concept-discovery-and-discovery-app) — install, quickstart, feedback |
 | ☁️ **Microsoft Discovery** | The cloud-hosted, team-scale experience on Azure. | [Microsoft Learn](https://learn.microsoft.com/en-us/azure/microsoft-discovery/) — full reference |
 
 In addition, this repository hosts the **public Discovery Catalog** — the canonical metadata catalog of AI research **agents** and **starter kits** contributed by Microsoft and ecosystem partners. Agent code, container images, and model weights live in each contributor's own infrastructure; the metadata and documentation that describe them live here, where they are PR-reviewed, schema-validated, and surfaced to every Discovery user.
+
+---
+
+## 🌐 Partner ecosystem
+
+Breakthrough science happens where disciplines, data, and computing meet. Microsoft Discovery is proud to work with a growing ecosystem of partners — trusted scientific publishers, AI-native research platforms, open-science initiatives, and leaders in accelerated computing — who bring their expertise into Discovery as ready-to-use agents. Together, these agents connect peer-reviewed knowledge, open data, predictive models, and high-performance simulation in a single agentic workflow, helping research teams move from question to evidence to result faster across the life sciences, chemistry and materials science, silicon and physics, and quantum.
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="agents/wiley-research-agent/"><img src="https://avatars.githubusercontent.com/u/37445193?s=192" width="96" height="96" alt="Wiley logo"></a><br>
+      <a href="agents/wiley-research-agent/"><strong>Wiley Research Agent</strong></a><br>
+      <sub>Citation-backed answers from Wiley's peer-reviewed scholarly literature.</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="agents/synthesize-bio/"><img src="https://avatars.githubusercontent.com/u/145417789?s=192" width="96" height="96" alt="Synthesize Bio logo"></a><br>
+      <a href="agents/synthesize-bio/"><strong>Synthesize Bio</strong></a><br>
+      <sub>Realistic human gene-expression data for virtual experiments, generated from a plain-language description.</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="agents/nvidia-alchemi/"><img src="https://avatars.githubusercontent.com/u/1728152?s=192" width="96" height="96" alt="NVIDIA logo"></a><br>
+      <a href="agents/nvidia-alchemi/"><strong>NVIDIA ALCHEMI</strong></a><br>
+      <sub>GPU-accelerated atomistic simulation with machine-learned interatomic potentials.</sub>
+    </td>
+  </tr>
+</table>
+
+Partner agents are published through the same PR-reviewed, schema-validated catalog as Microsoft's own agents.
+
+**For more details**, see the [Partner ecosystem page](docs/partner-ecosystem.md): every partner agent, what it does, and its setup requirements.
 
 ---
 
@@ -57,8 +78,6 @@ The canonical conceptual reference for both the app and the services is [Microso
 - [Bookshelf and Knowledge Bases](https://learn.microsoft.com/azure/microsoft-discovery/concept-bookshelf-knowledge-bases) — how indexing and retrieval work
 - [Tasks and investigations](https://learn.microsoft.com/azure/microsoft-discovery/concept-tasks-investigations) — the task-graph model
 
-For an app-specific 15-minute hands-on tour, see [`docs/discovery-app/quickstart.md`](docs/discovery-app/quickstart.md).
-
 ---
 
 ## 📦 What's in this repository
@@ -70,7 +89,7 @@ For an app-specific 15-minute hands-on tour, see [`docs/discovery-app/quickstart
 | 🎥 **[How to videos](/docs/how-to-videos/README.md)** | Curated how-to video content for Discovery workflows and onboarding. | Watching guided walkthroughs and quick task demos. |
 | 🧰 **[`starter-kits/`](/starter-kits/)** | Catalog of starter kits — `kit.json` manifests that bundle one or more catalog agents into a launchable scenario. | Browsing pre-built workflows, or publishing a new kit. |
 | 🧩 **[`skills/`](/skills/)** | Catalog of [Agent Skills](https://agentskills.io) — `SKILL.md` folders that package a reusable workflow any agent can load on demand. | Reusing proven research workflows, or publishing one of your own. |
-| 🧭 **[QuickStart Scenarios](quickstarts/README.md)** | Guides and supporting files for BioPharma, Silicon and Physics, Chemistry and Materials Science, and Bookshelf workflows. | Choose a scenario, check its availability and requirements, and start in a fresh project. |
+| 🧭 **[Validated Scenarios](validated-scenarios/README.md)** | Guides and supporting files for BioPharma, Chemistry and Materials Science, and Bookshelf workflows. | Choose a scenario, check its availability and requirements, and start in a fresh project. |
 | 💬 **[Discussions](https://techcommunity.microsoft.com/category/azure/discussions/microsoft-discovery-discussions)** | Q&A, Ideas, Bugs, and Show-and-tell — the single place for everything from "how do I…?" to bug reports, ideas, and sharing what you've built. | Asking questions, suggesting ideas, sharing what you've built, and reporting bugs. |
 | 🧪 **[`.github/skills/`](.github/skills/)** | Three Copilot skills auto-discovered by Copilot CLI and VS Code Copilot Chat — for browsing the catalog and deploying agents / starter kits to **Microsoft Discovery services** (cloud, via Microsoft Foundry). Not used by the local Discovery app today. | Researchers and developers integrating the catalog into a Microsoft Foundry workflow. |
 
@@ -80,7 +99,7 @@ For an app-specific 15-minute hands-on tour, see [`docs/discovery-app/quickstart
 
 ### Install and use the Discovery app
 
-The Microsoft Discovery app is a **self-contained desktop application** — no SDK, no cloud setup, no IT ticket. Download the latest release installer and follow the [Quickstart guide](docs/discovery-app/quickstart.md) to get started.
+The Microsoft Discovery app is a **self-contained desktop application** — no SDK, no cloud setup, no IT ticket. Download the latest release installer and follow the [Install guide](docs/discovery-app/install.md) to get started.
 
 **Have feedback?** See [`docs/discovery-app/feedback.md`](docs/discovery-app/feedback.md).
 
@@ -181,7 +200,6 @@ discovery/
 ├── docs/
 │   ├── discovery-app/                        ← End-user docs for the Discovery app
 │   │   ├── install.md
-│   │   ├── quickstart.md
 │   │   └── feedback.md
 │   ├── discovery-services/                   ← Pointer to Microsoft Learn (services live there)
 │   ├── authoring-guides/                     ← How to author and submit catalog content

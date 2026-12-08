@@ -43,10 +43,11 @@ from pathlib import Path
 from rules.registry import build_context, discover_rules, run_rules
 
 from .contribution import ContributionSummary, classify_contribution
+from .agent_cases import check_agent_cases
+from .tool_builds import check_tool_builds
 from .documentation import check_documentation
 from .findings import Failure
 from .policy_checks import check_policy
-from .release_assets import check_release_assets
 from .schema_checks import check_schema
 from .schemas import CatalogSchemas
 from .structural import check_structural
@@ -54,7 +55,6 @@ from .structural import check_structural
 
 LEGACY_RULE_IDS = frozenset({
     "CFG-001", "CFG-002", "CFG-003", "CFG-004",
-    "REL-001", "REL-002",
     "STR-001", "STR-002", "STR-003", "STR-005", "STR-006",
     "STR-009", "STR-010", "STR-011",
     "SCH-001", "SCH-002", "SCH-004", "SCH-005", "SCH-006",
@@ -64,7 +64,7 @@ LEGACY_RULE_IDS = frozenset({
     "SCH-036", "SCH-037",
     "POL-004", "POL-005", "POL-009", "POL-010", "POL-011", "POL-012",
     "DOC-001", "DOC-002", "DOC-003", "DOC-004", "DOC-005", "DOC-006",
-    "DOC-101", "DOC-102", "DOC-103", "DOC-104", "DOC-105",
+    "DOC-101", "DOC-102", "DOC-103", "DOC-104", "DOC-105", "DOC-106", "DOC-107", "DOC-108",
 })
 
 
@@ -139,9 +139,8 @@ def run_validation(
         path.replace("\\", "/").startswith(("agents/", "starter-kits/", "skills/"))
         for path in changed_files
     )
-    release_failures = check_release_assets(repo, changed_files)
     if not catalog_changed:
-        failures = release_failures + check_policy(
+        failures = check_policy(
             repo,
             set(),
             changed_files,
@@ -167,7 +166,7 @@ def run_validation(
     context = build_context(repo, changed_files)
     schemas = CatalogSchemas.load(repo)
 
-    failures: list[Failure] = list(release_failures)
+    failures: list[Failure] = []
     failures.extend(check_structural(repo, context.agent_folders, changed_files))
     failures.extend(check_schema(
         repo,
@@ -185,6 +184,8 @@ def run_validation(
         head_ref=head_ref,
     ))
     failures.extend(check_documentation(repo, context.agent_folders))
+    failures.extend(check_agent_cases(repo, changed_files))
+    failures.extend(check_tool_builds(repo, changed_files))
 
     # A policy file that could not be loaded as a mapping is a blocking config
     # error, not an empty policy: a malformed source-allowlist / base-images /
